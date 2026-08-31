@@ -1,3 +1,5 @@
+
+
 # Nubango
 
 Nubango is an iTunes-compatible Kerbango Tuning Service (KTS) server/proxy. Nubango is *really* just one CGI script and some static XML files.
@@ -37,7 +39,7 @@ sudo apt-get update && sudo apt install apache2
 sudo a2enmod rewrite cgi
 ```
 
-4. Add this `RewriteRule` to the the site file (Just before the line `</VirtualHost>`) at `/etc/apache2/sites-enabled/000-default.config`:
+4. Add this `RewriteRule` to the site file (Just before the line `</VirtualHost>`) at `/etc/apache2/sites-enabled/000-default.config`:
 
 ```shell
 RewriteEngine On
